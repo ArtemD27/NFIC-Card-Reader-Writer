@@ -1,0 +1,179 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<!-- Copyright 2017-2025 The MathWorks, Inc. -->
+<rsccat version="1.0" locale="en_US" product="sdrr" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="../../schema/msgcat.xsd">
+    <message>
+        <!-- Connect Hardware -->
+        <entry key="ConnectHardwareTitle">
+            Connect Hardware
+        </entry>
+        <entry key="ConnectHardware_CheckingDrivers">
+            Checking Drivers
+        </entry>
+        <entry key="ConnectHardware_Instruction">
+            Insert the RTL-SDR radio into an available USB port of your computer. Click 'Next' to install the USB driver. If the USB driver is already installed, you will be directed to the 'Test Radio Connection' screen.
+        </entry>
+        <entry key="ConnectHardware_WhatToConsider">
+            Make sure that there is only one RTL-SDR radio connected during USB driver installation. If you have multiple RTL-SDR radios, see &lt;a href="matlab:helpview('comm','rtlsdr_multiple_radios')"&gt;Configure Multiple RTL-SDR Radios&lt;/a&gt;.
+        </entry>
+
+        <!-- Unload and Blacklist -->
+        <entry key="UnloadAndBlacklist_Title">
+            Unload and Blacklist TV Receiver Kernel Module
+        </entry>
+        <entry key="UnloadAndBlacklist_InfoText1">
+            The kernel module for the digital TV driver is currently active and blocking the RTL-SDR driver. Unplug the RTL-SDR radio and click "Blacklist Kernel Module" to blacklist the digital TV driver kernel module (dvb_usb_rtl28xxu).You may be asked to enter your sudo password in the MATLAB® command window.
+        </entry>
+        <entry key="UnloadAndBlacklist_Blacklist">
+            Blacklist Kernel Module
+        </entry>
+        <entry key="UnloadAndBlacklist_InfoText2">
+            Once the blacklisting is complete, plug in the RTL-SDR radio into the same USB port and click "Next".
+
+        </entry>
+        <entry key="UnloadAndBlacklist_WhatToConsider">
+            If you intend to use the RTL-SDR radio for TV reception, you can remove the digital TV driver kernel module blacklist. For more information, see
+            '&lt;a href="matlab:helpview('comm','rtlsdr_blacklist')"&gt;Kernel driver is active, or device is claimed by second instance of librtlsdr&lt;/a&gt; section of Common Problems and Fixes.
+        </entry>
+        <entry key="CannotUnloadKernelModule">
+            Cannot unload kernel module. Unplug the RTL-SDR device and click "Blacklist Kernel Module". Once the blacklisting is complete, plug in the RTL-SDR device.
+        </entry>
+        <entry key="BlacklistingFailed">
+            Blacklisting failed. See "Common Problems and Fixes" in the documentation for more information.\n Click &lt;a href="matlab:helpview('comm','rtlsdr_blacklist')"&gt;here&lt;/a&gt; to open the documentation page and search for "Kernel driver is active, or device is claimed by second instance of librtlsdr".
+        </entry>
+        <entry key="BlacklistingFailedWithMessage">
+            Blacklisting failed with message:\n\n{0}\n\nSee "Common Problems and Fixes" in the documentation for more information.\n Click &lt;a href="matlab:helpview('comm','rtlsdr_blacklist')"&gt;here&lt;/a&gt; to open the documentation page and search for "Kernel driver is active, or device is claimed by second instance of librtlsdr".
+        </entry>
+        <entry key="BlacklistingSuccess">
+            Blacklisting completed. Plug in the RTL-SDR device to the same USB port.
+        </entry>
+
+        <!-- Install Driver - Windows -->
+        <entry key="InstallDriverWindows_Title">
+            Install USB Driver
+        </entry>
+        <entry key="InstallDriverWindows_InfoText1">
+            To install the USB driver required for the RTL-SDR radio, you need the Zadig software, which was automatically downloaded as a part of support package installation.    </entry>
+        <entry key="InstallDriverWindows_AdminPriv">
+            Installation of USB driver requires administrator privileges. If you see a window asking you to give permission to the app to make changes to your PC, click "Yes" to continue.
+        </entry>
+        <entry key="InstallDriverWindows_InfoText3">
+            When you click 'Next', the Zadig software will be launched in a separate window. Make sure to read the instructions in the 'Hardware Setup' window to configure the Zadig software.
+        </entry>
+        <entry key="InstallDriverWindows_WhatToConsider">
+            For more information on driver installation, see &lt;a href="matlab:helpview('comm','rtlsdr_zadig')"&gt;Install USB Driver with Zadig Software&lt;/a&gt;.
+        </entry>
+        <entry key="InstallDriverWindows_InstallerFailed">
+            Cannot start Zadig. Check if Zadig is installed properly to {0}.
+        </entry>
+
+        <!-- Install Driver - Windows - Identify Radio -->
+        <entry key="InstallDriverWindowsIdentifyRadio_Title">
+            Install USB Driver - Identify Radio
+        </entry>
+        <entry key="InstallDriverWindowsIdentifyRadio_InfoText1">
+            Select "RTL2838UHIDIR(Composite Parent)" or "RTL2832U" from the dropdown menu in the Zadig software window. If these devices are not listed, select "Bulk-In, Interface (Interface 0)".
+        </entry>
+        <entry key="InstallDriverWindowsIdentifyRadio_InfoText2">
+            The Zadig dropdown lists the connected USB devices, such as your keyboard or mouse. Selecting the wrong device will overwrite the USB driver of the device. To confirm you have selected the correct RTL-SDR radio, unplug the radio and check if the radio disappears from the dropdown list. Plug the radio back in and check that the radio reappears in the dropdown list.    </entry>
+        <entry key="InstallDriverWindowsIdentifyRadio_CheckBoxText">
+            I confirm that I selected the correct radio in the Zadig software.
+        </entry>
+        <entry key="InstallDriverWindowsIdentifyRadio_WhatToConsider">
+            If your device is not listed in the dropdown, make sure that you have selected "List All Devices" in the "Options" menu.&lt;br&gt;&lt;br&gt; For more information on driver installation, see &lt;a href="matlab:helpview('comm','rtlsdr_zadig')"&gt;Install USB Driver with Zadig Software&lt;/a&gt;.
+        </entry>
+
+        <!-- Install Driver - Windows - Select Driver -->
+        <entry key="InstallDriverWindowsSelectDriver_Title">
+            Install USB Driver - Select Driver
+        </entry>
+        <entry key="InstallDriverWindowsSelectDriver_InfoText1">
+            In the Zadig software window, make sure that the box to the right of the green arrow shows "WinUSB".
+        </entry>
+        <entry key="InstallDriverWindowsSelectDriver_WhatToConsider">
+            For more information on driver installation, see &lt;a href="matlab:helpview('comm','rtlsdr_zadig')"&gt;Install USB Driver with Zadig Software&lt;/a&gt;.
+        </entry>
+
+        <!-- Install Driver - Windows - Install -->
+        <entry key="InstallDriverWindowsInstall_Title">
+            Install USB Driver - Install
+        </entry>
+        <entry key="InstallDriverWindowsInstall_InfoText1">
+            Click "Replace Driver" in the Zadig software window. Instead of "Replace Driver", it may also show "Install Driver" or "Re-install Driver".    </entry>
+        <entry key="InstallDriverWindowsInstall_InfoText2">
+            Once the installation is complete, close the Zadig software and click "Next".
+        </entry>
+        <entry key="InstallDriverWindowsInstall_WhatToConsider">
+            After the installation is complete, you will see a dialog with a message "The driver was installed successfully". Additionally, there will be a message "Driver Installation: SUCCESS" in the status field at the bottom of the Zadig software window.&lt;br&gt;&lt;br&gt;For more information on driver installation, see &lt;a href="matlab:helpview('comm','rtlsdr_zadig')"&gt;Install USB Driver with Zadig Software&lt;/a&gt;.
+        </entry>
+
+        <!-- Install Driver - Linux -->
+        <entry key="InstallDriverLinux_Title">
+            Install Udev Rules
+        </entry>
+        <entry key="InstallDriverLinux_InfoText1">
+            Click "Next" to install the udev rules required to use the RTL-SDR radio. You may be asked to enter your sudo password in the MATLAB® command window.        </entry>
+        <entry key="InstallDriverLinux_WhatToConsider">
+            Installation of udev rules require administrator privileges. If you do not have sudo permissions, contact your system administrator.
+        </entry>
+        <entry key="UdevRulesFailed">
+            RTL-SDR udev rule installation failed with message:\n\n{0}
+        </entry>
+
+        <!-- Test Connection -->
+        <entry key="TestConnection_Title">
+            Test Radio Connection
+        </entry>
+        <entry key="TestConnection_InfoText1">
+            Click "Test Connection" to run a basic connection test.
+        </entry>
+        <entry key="TestConnection_RadioName">
+            Radio Name
+        </entry>
+        <entry key="TestConnection_RadioAddress">
+            Radio Address
+        </entry>
+        <entry key="TestConnection_Tuner">
+            Tuner
+        </entry>
+        <entry key="TestConnection_Manufacturer">
+            Manufacturer
+        </entry>
+        <entry key="TestConnection_Product" note="as in things manufactured">
+            Product
+        </entry>
+        <entry key="TestConnection_Test">
+            Test Connection
+        </entry>
+        <entry key="TestConnection_StatusConnect">
+            Search and connect
+        </entry>
+        <entry key="TestConnection_StatusTestRx">
+            Test receiver
+        </entry>
+        <entry key="TestConnection_WhatToConsider">
+            If the "Search and connect" field fails, unplug your radio and plug it into the same USB port. Click "Test Connection" again.
+        </entry>
+        <entry key="TestConnection_WhatToConsider2">
+            It may take several seconds for the app to test radio connection.
+        </entry>
+
+        <!-- Setup Complete -->
+        <entry key="SetupCompleteDescription">
+            The hardware setup process for RTL-SDR radio is complete.
+        </entry>
+
+        <entry key="CannotConnect">
+            Cannot connect to radio. Check radio connection.
+        </entry>
+        <entry key="USBConnectionFailed">
+            USB connection to radio failed. Click "Back" and reinstall the USB driver.
+        </entry>
+        <entry key="sudoPasswordTimeout">
+            sudo password inquiry timed out. Please retry and enter the sudo password in the MATLAB® command window.
+        </entry>
+        <entry key="RadioNotPluggedIn">
+            Cannot detect the RTL-SDR radio. Insert the RTL-SDR radio into an available USB port of your computer.
+        </entry>
+
+    </message>
+</rsccat>

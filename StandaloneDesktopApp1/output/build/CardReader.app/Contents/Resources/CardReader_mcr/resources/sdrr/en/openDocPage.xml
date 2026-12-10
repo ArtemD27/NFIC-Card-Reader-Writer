@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<rsccat version="1.0" locale="en_US" product="sdrr" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="../../schema/msgcat.xsd">
+    <message> 
+        <entry key="NoAcrobatReader">Cannot find Acrobat Reader. Please install Acrobat Reader to access the RTL-SDR support package documentation.</entry>
+    </message>
+</rsccat>
+<!-- Copyright 2013 The MathWorks, Inc.
+-->

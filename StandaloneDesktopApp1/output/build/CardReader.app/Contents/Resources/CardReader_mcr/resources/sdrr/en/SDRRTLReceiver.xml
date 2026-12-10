@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<rsccat version="1.0" locale="en_US" product="sdrr" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="../../schema/msgcat.xsd">
+    <message> 
+        <entry key="InvalidSamplesPerFrame">
+          SamplesPerFrame must be a positive scalar integer and multiple of 256.\n
+          {0}
+        </entry>
+        <entry key="InvalidRadioAddress" note="stringDatatypeUpdate">
+          RadioAddress must be a character vector containing a scalar, non-negative integer.
+        </entry>
+        <entry key="UnsupportedOutputType">
+          Requested output data type, {0}, is not supported.
+        </entry>
+        <entry key="InvalidSampleRate">
+          SampleRate R must conform to the following conditions: 225e3 &lt; R &lt;= 300e3 or 900e3 &lt; R &lt;= 3200e3.
+        </entry>
+        <entry key="captureTooFewArgs" context="error">capture function requires specifying a minimum of two input arguments. The SDRRTLReceiver system object to capture with and the size of the proposed capture. e.g. capture(rx, 500) returns 500 samples. Type 'help capture' to learn more.</entry>
+        <entry key="captureTooManyArgs" context="error">capture function returns a maximum of three output arguments: [Data, Metadata]. Type 'help capture' to learn more.</entry> 
+        <entry key="captureSamplesRounding" context="warning">Capture size (Samples) must correspond to a whole number of samples. Rounding up to the nearest whole sample.</entry>
+        <entry key="captureSecondsRounding" context="warning">Capture size (Seconds) must correspond to a whole number of samples. Rounding up to the nearest whole sample.</entry> 
+        <entry key="captureLengthTooLarge" context="error">Requested capture length ({0} Samples) exceeds maximum value ({1} Samples).</entry>        
+        <entry key="ExpectedbasebandFile" context="error">Invalid file type. File type must be a baseband file.</entry>
+    </message>
+</rsccat>
+<!-- Copyright 2013-2023 The MathWorks, Inc.
+-->

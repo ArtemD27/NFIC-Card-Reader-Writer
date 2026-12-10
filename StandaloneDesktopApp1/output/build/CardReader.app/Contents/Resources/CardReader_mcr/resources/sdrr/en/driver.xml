@@ -1,0 +1,147 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<!-- Copyright 2014-2018 The MathWorks, Inc. -->
+<rsccat version="1.0" locale="en_US" product="sdrr" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="../../schema/msgcat.xsd">
+<message>
+
+  <entry key="UnknownResetType">
+    Unknown reset type {0}.
+  </entry>
+
+  <entry key="DeviceStrings" note="stringDatatypeUpdate">
+    Failed to get device character vectors for device {0}.
+  </entry>
+    
+  <entry key="NumGainValues">
+    Cannot determine allowed gain values for device {0}.
+  </entry>
+  
+  <entry key="SettingWhileStreaming">
+    Cannot set {0} while streaming. Call release to stop streaming.
+  </entry>
+  
+  <entry key="LostConnection">
+    Lost connection to radio {0}. Call release, connect radio to computer, and call step again.
+  </entry>
+
+  <entry key="LostConnectionSL">
+    Lost connection to radio {0}. Connect radio to computer and run model again.
+  </entry>
+
+  <entry key="CannotOpenRadio">
+    Failed to communicate with radio {0}. Check if your radio is connected to your computer or USB driver is installed.
+  </entry>
+
+  <entry key="ResetFailed">
+    Failed to reset radio.
+  </entry>
+
+  <entry key="FailedParamSet">
+    Failed to set parameter {0}.
+  </entry>
+
+  <entry key="FailedParamGet">
+    Failed to get parameter {0}.
+  </entry>
+
+  <entry key="InvalidADCRate">
+    Sample rate must be positive.
+  </entry>
+
+  <entry key="OffsetTuningR802T">
+    Cannot use offset tuning with R820T tuner.
+  </entry>
+
+  <entry key="OffsetTuningDirectSampling">
+    Cannot use offset tuning with direct sampling enabled.
+  </entry>
+
+  <entry key="InvalidNumMLBuffers">
+    Number of MATLAB frame buffers must be a positive scalar integer.
+  </entry>
+
+  <entry key="InvalidNumUSBBuffers">
+    Number of USB buffers must be a positive scalar integer.
+  </entry>
+
+  <entry key="InvalidDataType">
+    Data type must be double, single, or int16.
+  </entry>
+
+  <entry key="InvalidSamplesPerFrame">
+    SamplesPerFrame must be a positive scalar integer and multiple of 256.
+  </entry>
+
+  <entry key="FailedMemoryAllocation">
+    Failed to allocate memory for {0}.
+  </entry>
+
+  <entry key="AlreadyStreaming">
+    Streaming already started on radio {0}; must stop before restarting.
+  </entry>
+  
+  <entry key="FailedNumFramesInBurst">
+    Requested number of frames in burst is too large. The maximum total 
+    IQ complex sample count in a burst is 268435455. With current 
+    SamplesPerFrame value, NumFramesInBurst must be less than or equal 
+    to {0}.
+  </entry>
+  
+  <entry key="PossibleDriverError">
+    Failed to communicate with the radio. Run Hardware Setup App to fix driver issues. In MATLAB, on the HOME toolstrip select "Add-Ons -> Manage Add-Ons", then select Communications Toolbox Support for RTL-SDR Radio and click "Setup" to start Hardware Setup App.
+  </entry>
+    
+<!-- Following are copied from SDR\en\CAPI.xml. We need to find a way to share error messages, while keeping SPI specific ones here -->
+
+
+<!-- These come from the libraries that may not use std::exception as
+the basis for their exceptions. -->
+<entry key="UnknownException">
+An unknown exception occurred during the execution of a driver function.\n
+{0}
+</entry>
+
+<!-- Most of libstdc++ and likely most of boost derive their exceptions on
+std::exception and so will use this entry. -->
+<entry key="StdException">
+A standard exception occurred during the execution of a driver function. 
+The exception reported was:\n
+{0}
+</entry>
+
+<!-- These are exceptions that reflect internal error conditions in our own
+software (i.e. libmwsdrfdriver) that should not happen but are thrown to prevent
+more catastrophic behavior such as segfaults.  These are expressed in the code
+by use of the dbg::assrtm_throw command.  One can do a source code search to see
+them. -->
+<entry key="GenericSDRException">
+A generic SDR exception occurred during the execution of a driver function. 
+The exception reported was:\n
+{0}
+</entry>
+
+<!--
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+The rest of this catalog are specific SDR IDs generated within the driver
+library and are expressed in the code by use of a throw of an MWErrIDException.
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+-->
+<entry key="DriverNotFound">
+Driver object not found. {0}
+</entry>
+
+<entry key="CreateDriverAlreadyInUse">
+Cannot create a driver for the specified address.  The address ''{0}'' is 
+already owned by a block, block dialog, or System object.  Stop the simulation, 
+close the open dialog, or call the release method of the System object to allow 
+a new owner to be assigned.
+</entry>
+
+<entry key="CreateDriverCouldNotCreateDriver">
+Cannot create a driver for the specified address.  Either no connection could be 
+made or the device on the specified address is not a known SDR radio.  The 
+following error was returned:\n
+{0}
+</entry>
+
+</message>
+</rsccat>

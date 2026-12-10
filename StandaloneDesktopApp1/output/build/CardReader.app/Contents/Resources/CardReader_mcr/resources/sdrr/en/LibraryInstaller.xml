@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<rsccat version="1.0" locale="en_US" product="sdrr" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="../../schema/msgcat.xsd">
+    <message> 
+        <entry key="CannotInstall">Cannot install package: {0}.</entry>
+        <entry key="CannotFindSourcePath">Cannot determine directory name for {0} source.</entry>
+        <entry key="WrongLinux">Unsupported Linux distribution.</entry>
+        <entry key="UnknownLinux">Cannot determine Linux distribution.</entry>
+        <entry key="OpenFile">Cannot open file {0}.</entry>
+        <entry key="SystemCmdFailed">System command failed:\n{0}\n Log file is saved as:\n{1}</entry>
+      </message>
+</rsccat>

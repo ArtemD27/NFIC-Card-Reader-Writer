@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<rsccat version="1.0" locale="en_US" product="sdrr" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="../../schema/msgcat.xsd">
+  <message>
+    <entry key="ResourceRegFailed">Resource catalog registry failed.</entry>
+    <entry key="BadArch">
+      This support package does not support the platform ''{0}''.
+    </entry>
+  </message>
+</rsccat>
+<!-- Copyright 2013-2017 The MathWorks, Inc.
+-->
